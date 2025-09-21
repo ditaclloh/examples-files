@@ -1,0 +1,50 @@
+[
+    {
+        "Product":"TQ5403",
+        "Alternative Products":"TQ6602 GEN2",
+        "End of Sale":"4 Sep 2025",
+        "End of SW Support":"",
+        "End of Life":"",
+        "product_type":"1"
+    },
+    {
+        "Product":"MCF2000M",
+        "Alternative Products":"MCF3000 Series",
+        "End of Sale":"4 Sep 2019",
+        "End of SW Support":"3 Sep 2021",
+        "End of Life":"3 Sep 2024",
+        "product_type":"3"
+    },
+    {
+        "Product":"iMAP Filler (TN-M000A)",
+        "Alternative Products":"",
+        "End of Sale":"18 Jul 2018",
+        "End of SW Support":"",
+        "End of Life":"18 Jul 2020",
+        "product_type":"2"
+    },
+    {
+        "Product":"AT-X.21-DTE",
+        "Alternative Products":"",
+        "End of Sale":"8 Jun 2018",
+        "End of SW Support":"",
+        "End of Life":"7 Jun 2020",
+        "product_type":"3"
+    },
+    {
+        "Product":"AT-iMG017",
+        "Alternative Products":"",
+        "End of Sale":"8 Jun 2018",
+        "End of SW Support":"",
+        "End of Life":"7 Jun 2020",
+        "product_type":"2"
+    },
+    {
+        "Product":"AT-TQ0045",
+        "Alternative Products":"",
+        "End of Sale":"8 Jun 2018",
+        "End of SW Support":"",
+        "End of Life":"7 Jun 2023",
+        "product_type":"1"
+    }
+]
